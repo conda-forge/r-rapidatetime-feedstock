@@ -3,7 +3,7 @@
 
 package:
   name: r-rapidatetime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f4a33209c42e424cf58a95abe7ddff7501410703f2a3573cda4415d1109ff616
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
